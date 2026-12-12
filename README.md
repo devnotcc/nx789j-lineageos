@@ -1,30 +1,27 @@
-# LineageOS 23.2 for the REDMAGIC 10 Pro / 10S Pro (NX789J)
+# LineageOS 24.0 for the REDMAGIC 10 Pro / 10S Pro (NX789J)
 
-Unofficial [LineageOS](https://lineageos.org) 23.2 (Android 16) build for the nubia REDMAGIC
+Unofficial [LineageOS](https://lineageos.org) 24.0 (Android 17, `CP2A.260605.016`) build for the nubia REDMAGIC
 10 Pro and 10S Pro (model **NX789J**), in two variants:
 
 - **gapps**: with Google apps ([MindTheGapps](https://github.com/MindTheGapps))
 - **vanilla**: no Google apps
 
-Both come with the same KernelSU-Next + SUSFS kernel and **RedMagic Tools** (cooling fan, side
+Both come with the same GKI 6.6.92 + KernelSU-Next 3.4.2 + SUSFS v2.4.0 kernel and **RedMagic Tools** (cooling fan, side
 slider, performance modes, charge separation) as the
 [Evolution X build](https://github.com/devnotcc/nx789j-evox).
 
-> [!WARNING]
-> **Not tested on a phone yet.** These builds are made from the same device tree, vendor blobs
-> and kernel as the Evolution X build, which is in daily use, but no one has started LineageOS
-> from these images yet. Have a backup and a way back (the installer app's backup, or a stock
-> EDL package) before trying it, and please report how it went in the [issues](../../issues).
+> [!NOTE]
+> **LineageOS 24.0 (`gapps`) has been booted and verified on NX789J** (`CP2A.260605.016 release-keys`, Android 17,
+> SELinux `Enforcing`, GKI `6.6.92` + KernelSU-Next `3.4.2` + SUSFS `v2.4.0`). The **vanilla** variant is built from
+> the exact same tree and kernel without Google apps. Have a backup and a way back (the installer app's backup, or
+> a stock EDL package) before flashing, and please report any issues in [issues](../../issues).
 
-Screenshots will follow once it has been installed on a phone.
+**Download:** [Releases](../../releases) (latest: **24.0-20261212**).
 
-**Download:** [Releases](../../releases) (latest: **23.2-20261104.2**).
-
-## What should work
+## What works
 
 Everything listed as working for the [Evolution X build](https://github.com/devnotcc/nx789j-evox#what-works)
-uses the same device tree and should behave the same here, but none of it has been confirmed on
-LineageOS. Not ported yet (same as Evolution X): the shoulder triggers and the RGB lighting.
+uses the same device tree, vendor blobs, and kernel. Not ported yet (same as Evolution X): the shoulder triggers and the RGB lighting.
 
 ## Install
 
@@ -53,7 +50,7 @@ want (`lineage-gapps-…` or `lineage-vanilla-…`).
 
 ## Source
 
-- Device tree: [android_device_nubia_nx789j](https://github.com/devnotcc/android_device_nubia_nx789j)
+- Device tree: [android_device_nubia_nx789j](https://github.com/devnotcc/android_device_nubia_nx789j) (`cnb` branch for Android 17)
 - Vendor blobs (from RedMagicOS 11.0.4): [android_vendor_nubia_nx789j](https://github.com/devnotcc/android_vendor_nubia_nx789j)
 - Kernel (GKI 6.6.92 + KernelSU-Next + SUSFS): [android_kernel_nubia_nx789j](https://github.com/devnotcc/android_kernel_nubia_nx789j)
 
