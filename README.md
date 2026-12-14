@@ -16,7 +16,7 @@ slider, shoulder triggers, RGB lighting, performance modes, charge separation) a
 > the exact same tree and kernel without Google apps. Have a backup and a way back (the installer app's backup, or
 > a stock EDL package) before flashing, and please report any issues in [issues](../../issues).
 
-**Download:** [Releases](../../releases) (latest: **24.0-20261212**).
+**Download:** [Releases](../../releases) (latest: **24.0-20261214**).
 
 ## What works
 
