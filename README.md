@@ -6,8 +6,8 @@ Unofficial [LineageOS](https://lineageos.org) 24.0 (Android 17, `CP2A.260605.016
 - **gapps**: with Google apps ([MindTheGapps](https://github.com/MindTheGapps))
 - **vanilla**: no Google apps
 
-Both come with the same GKI 6.6.92 + KernelSU-Next 3.4.2 + SUSFS v2.4.0 kernel and **RedMagic Tools** (cooling fan, side
-slider, performance modes, charge separation) as the
+Both come with the same GKI 6.6.92 + KernelSU-Next 3.4.2 + SUSFS v2.4.0 kernel and **RedMagic Tools** (interactive 3D phone UI + Classic List, cooling fan, side
+slider, shoulder triggers, RGB lighting, performance modes, charge separation) as the
 [Evolution X build](https://github.com/devnotcc/nx789j-evox).
 
 > [!NOTE]
@@ -21,7 +21,11 @@ slider, performance modes, charge separation) as the
 ## What works
 
 Everything listed as working for the [Evolution X build](https://github.com/devnotcc/nx789j-evox#what-works)
-uses the same device tree, vendor blobs, and kernel. Not ported yet (same as Evolution X): the shoulder triggers and the RGB lighting.
+uses the same device tree, vendor blobs, and kernel — including shoulder triggers, RGB lighting, and the interactive 3D RedMagic Tools UI.
+
+## Support & Community
+
+- Telegram: [t.me/redmagic10pro](https://t.me/redmagic10pro) — not owned by me, but I will be active there for support and questions.
 
 ## Install
 
