@@ -47,6 +47,13 @@ checks the phone after it starts.
 1. Set up the installer: see its [Getting started](https://github.com/devnotcc/nx789j-installer#getting-started).
 2. Pick **LineageOS**, choose with or without Google apps, and follow the steps.
 
+### Update from TWRP: flashable zip
+
+Already on LineageOS from this repo, with [TWRP](https://github.com/devnotcc/nx789j-twrp)
+installed? Each release has a `LineageOS-…-nx789j-twrp.zip` you can flash like any custom ROM
+zip. Your apps and data stay, as long as you flash the same variant (GApps over GApps, vanilla over
+vanilla). Download, join and flash: **[INSTALL-TWRP.md](INSTALL-TWRP.md)**.
+
 ### Manual: EDL with the toolbox's tools
 
 Step by step with `fh_loader`: **[MANUAL.md](MANUAL.md)**. Use the images of the variant you
