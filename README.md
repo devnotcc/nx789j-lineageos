@@ -54,7 +54,9 @@ want (`lineage-gapps-…` or `lineage-vanilla-…`).
 
 ## Source
 
-- Device tree: [android_device_nubia_nx789j](https://github.com/devnotcc/android_device_nubia_nx789j) (`cnb` branch for Android 17)
+- Device tree: [android_device_nubia_nx789j](https://github.com/devnotcc/android_device_nubia_nx789j) (`cnb` branch for Android 17).
+  Every change to LineageOS source, with the pinned manifest and build steps, is in its
+  [`patches/lineage`](https://github.com/devnotcc/android_device_nubia_nx789j/tree/cnb/patches/lineage).
 - Vendor blobs (from RedMagicOS 11.0.4): [android_vendor_nubia_nx789j](https://github.com/devnotcc/android_vendor_nubia_nx789j)
 - Kernel (GKI 6.6.92 + KernelSU-Next + SUSFS): [android_kernel_nubia_nx789j](https://github.com/devnotcc/android_kernel_nubia_nx789j)
 
