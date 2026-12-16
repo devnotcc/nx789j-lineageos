@@ -13,7 +13,7 @@ For phones that **already run LineageOS from this repo** and have
 ## 1. Download and join
 
 GitHub only takes files up to 2 GiB, so each zip comes in parts. From the release of your variant
-([GApps](../../releases/tag/gapps-24.0-20261214) or [vanilla](../../releases/tag/vanilla-24.0-20261214)),
+([GApps](../../releases/tag/gapps-24.0-20261216) or [vanilla](../../releases/tag/vanilla-24.0-20261216)),
 download every `LineageOS-…-nx789j-twrp.zip.00*` part and the `.sha256` file into one folder, then
 join them.
 
@@ -43,7 +43,7 @@ and restart**), enter your PIN or password when it asks so it can read internal 
 the joined zip over USB (MTP) or:
 
 ```powershell
-adb push LineageOS-24.0-20261214-gapps-nx789j-twrp.zip /sdcard/
+adb push LineageOS-24.0-20261216-gapps-nx789j-twrp.zip /sdcard/
 ```
 
 No room or storage locked? Use sideload instead: in TWRP go to **Advanced → ADB Sideload**, swipe,
